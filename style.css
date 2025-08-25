@@ -1,0 +1,69 @@
+
+body {
+    font-family: 'Arial Narrow';
+    margin: 0;
+    padding: 0;
+    background-color: #8ACE00;
+}
+
+.header {
+    
+    color: rgb(0, 0, 0);
+    text-align: center;
+    padding: 15px;
+    font-size: 1.5em;
+    width: 20rem;
+}
+
+.content {
+    padding: 20px;
+    font-family: 'Arial Narrow';
+    font-weight: bold;
+}
+
+.input-container {
+    margin-bottom: 15px;
+}
+
+input[type=&quot;text&quot;] {
+    appreance: none;
+    width: 100%;
+    padding: 10px;
+    box-sizing: border-box;
+    font-size: 16px;
+    font-family: 'Arial Narrow';
+    font-weight: bold;
+    background-color: #000000;
+}
+
+ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+li {
+
+    margin: 10px 0;
+    display: flex;
+    align-items: center;
+    font-size: 1.2em;
+}
+
+.completed {
+    text-decoration: line-through;
+}
+
+.checkbox {
+    appearance: none;
+    width: 20px;
+    height: 20px;
+    font-weight: bold;
+    background-color: rgb(255, 255, 255);
+    position: relative;
+    display: inline-block;
+}
+
+.checkbox:checked {
+    background-color: rgb(0, 0, 0);
+}
